@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-20T23:45:28.293603+00:00",
+  "generated_at_utc": "2026-12-15T12:04:35.834066+00:00",
   "base_url": "https://xn--gck1f423k.xn--1bvt37a.tools",
   "input_source": "uma_skills.csv",
-  "ko_name_count": 1727,
-  "requested_skill_count": 1727,
-  "skill_count": 1727,
+  "ko_name_count": 1751,
+  "requested_skill_count": 1751,
+  "skill_count": 1751,
   "unresolved_skill_count": 0,
-  "margin_count": 6605,
+  "margin_count": 6663,
   "course_count": 5,
   "running_styles": {
     "runner": "逃げ",

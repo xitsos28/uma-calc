@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-11-20T23:45:28.292280+00:00",
+  "generated_at_utc": "2026-12-15T12:04:35.828069+00:00",
   "base_url": "https://xn--gck1f423k.xn--1bvt37a.tools",
   "messages": [
     {
       "level": "INFO",
       "stage": "ID_FILE",
       "url": "uma_skills.csv",
-      "message": "입력 ID 1727개 / 중복 제거 후 1727개",
+      "message": "입력 ID 1751개 / 중복 제거 후 1751개",
       "skill_id": null,
       "course_id": null,
       "running_style": null
@@ -15,16 +15,16 @@
       "level": "INFO",
       "stage": "ID_FILE",
       "url": "uma_skills.csv",
-      "message": "한국어 스킬명 1727개 읽음",
+      "message": "한국어 스킬명 1751개 읽음",
       "skill_id": null,
       "course_id": null,
       "running_style": null
     },
     {
       "level": "INFO",
-      "stage": "RESUME",
-      "url": "u_tools_db\\skills.json",
-      "message": "기존 skills.json에서 1693개 불러옴",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 100/1751",
       "skill_id": null,
       "course_id": null,
       "running_style": null
@@ -33,98 +33,8 @@
       "level": "INFO",
       "stage": "SKILL_DETAIL",
       "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/200342",
-      "message": "기존 데이터 사용 100/1727",
+      "message": "진행률 100/1751 / 성공 100",
       "skill_id": 200342,
-      "course_id": null,
-      "running_style": null
-    },
-    {
-      "level": "INFO",
-      "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/200941",
-      "message": "기존 데이터 사용 200/1727",
-      "skill_id": 200941,
-      "course_id": null,
-      "running_style": null
-    },
-    {
-      "level": "INFO",
-      "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/201382",
-      "message": "기존 데이터 사용 300/1727",
-      "skill_id": 201382,
-      "course_id": null,
-      "running_style": null
-    },
-    {
-      "level": "INFO",
-      "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/202172",
-      "message": "기존 데이터 사용 400/1727",
-      "skill_id": 202172,
-      "course_id": null,
-      "running_style": null
-    },
-    {
-      "level": "INFO",
-      "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/202662",
-      "message": "기존 데이터 사용 500/1727",
-      "skill_id": 202662,
-      "course_id": null,
-      "running_style": null
-    },
-    {
-      "level": "INFO",
-      "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203172",
-      "message": "기존 데이터 사용 600/1727",
-      "skill_id": 203172,
-      "course_id": null,
-      "running_style": null
-    },
-    {
-      "level": "INFO",
-      "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/210022",
-      "message": "기존 데이터 사용 700/1727",
-      "skill_id": 210022,
-      "course_id": null,
-      "running_style": null
-    },
-    {
-      "level": "INFO",
-      "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/900311",
-      "message": "기존 데이터 사용 800/1727",
-      "skill_id": 900311,
-      "course_id": null,
-      "running_style": null
-    },
-    {
-      "level": "INFO",
-      "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/910151",
-      "message": "기존 데이터 사용 900/1727",
-      "skill_id": 910151,
-      "course_id": null,
-      "running_style": null
-    },
-    {
-      "level": "INFO",
-      "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/10451",
-      "message": "기존 데이터 사용 1000/1727",
-      "skill_id": 10451,
-      "course_id": null,
-      "running_style": null
-    },
-    {
-      "level": "INFO",
-      "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/100941",
-      "message": "기존 데이터 사용 1100/1727",
-      "skill_id": 100941,
       "course_id": null,
       "running_style": null
     },
@@ -132,7 +42,7 @@
       "level": "INFO",
       "stage": "CHECKPOINT",
       "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
-      "message": "중간 저장 완료: 1200/1727",
+      "message": "중간 저장 완료: 200/1751",
       "skill_id": null,
       "course_id": null,
       "running_style": null
@@ -140,63 +50,279 @@
     {
       "level": "INFO",
       "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/110891",
-      "message": "진행률 1200/1727 / 성공 1713",
-      "skill_id": 110891,
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/200941",
+      "message": "진행률 200/1751 / 성공 200",
+      "skill_id": 200941,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 300/1751",
+      "skill_id": null,
       "course_id": null,
       "running_style": null
     },
     {
       "level": "INFO",
       "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/101302211",
-      "message": "기존 데이터 사용 1300/1727",
-      "skill_id": 101302211,
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/201382",
+      "message": "진행률 300/1751 / 성공 300",
+      "skill_id": 201382,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 400/1751",
+      "skill_id": null,
       "course_id": null,
       "running_style": null
     },
     {
       "level": "INFO",
       "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/103203211",
-      "message": "기존 데이터 사용 1400/1727",
-      "skill_id": 103203211,
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/202172",
+      "message": "진행률 400/1751 / 성공 400",
+      "skill_id": 202172,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 500/1751",
+      "skill_id": null,
       "course_id": null,
       "running_style": null
     },
     {
       "level": "INFO",
       "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/105201211",
-      "message": "기존 데이터 사용 1500/1727",
-      "skill_id": 105201211,
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/202662",
+      "message": "진행률 500/1751 / 성공 500",
+      "skill_id": 202662,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 600/1751",
+      "skill_id": null,
       "course_id": null,
       "running_style": null
     },
     {
       "level": "INFO",
       "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/107401111",
-      "message": "기존 데이터 사용 1600/1727",
-      "skill_id": 107401111,
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203172",
+      "message": "진행률 600/1751 / 성공 600",
+      "skill_id": 203172,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 700/1751",
+      "skill_id": null,
       "course_id": null,
       "running_style": null
     },
     {
       "level": "INFO",
       "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/111101111",
-      "message": "기존 데이터 사용 1700/1727",
-      "skill_id": 111101111,
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203801",
+      "message": "진행률 700/1751 / 성공 700",
+      "skill_id": 203801,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 800/1751",
+      "skill_id": null,
       "course_id": null,
       "running_style": null
     },
     {
       "level": "INFO",
       "stage": "SKILL_DETAIL",
-      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/113301211",
-      "message": "기존 데이터 사용 1727/1727",
-      "skill_id": 113301211,
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/900161",
+      "message": "진행률 800/1751 / 성공 800",
+      "skill_id": 900161,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 900/1751",
+      "skill_id": null,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "SKILL_DETAIL",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/901321",
+      "message": "진행률 900/1751 / 성공 900",
+      "skill_id": 901321,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 1000/1751",
+      "skill_id": null,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "SKILL_DETAIL",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/920461",
+      "message": "진행률 1000/1751 / 성공 1000",
+      "skill_id": 920461,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 1100/1751",
+      "skill_id": null,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "SKILL_DETAIL",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/100741",
+      "message": "진행률 1100/1751 / 성공 1100",
+      "skill_id": 100741,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 1200/1751",
+      "skill_id": null,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "SKILL_DETAIL",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/110621",
+      "message": "진행률 1200/1751 / 성공 1200",
+      "skill_id": 110621,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 1300/1751",
+      "skill_id": null,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "SKILL_DETAIL",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/101001111",
+      "message": "진행률 1300/1751 / 성공 1300",
+      "skill_id": 101001111,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 1400/1751",
+      "skill_id": null,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "SKILL_DETAIL",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/102902211",
+      "message": "진행률 1400/1751 / 성공 1400",
+      "skill_id": 102902211,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 1500/1751",
+      "skill_id": null,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "SKILL_DETAIL",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/104801211",
+      "message": "진행률 1500/1751 / 성공 1500",
+      "skill_id": 104801211,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 1600/1751",
+      "skill_id": null,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "SKILL_DETAIL",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/106902111",
+      "message": "진행률 1600/1751 / 성공 1600",
+      "skill_id": 106902111,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "CHECKPOINT",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills",
+      "message": "중간 저장 완료: 1700/1751",
+      "skill_id": null,
+      "course_id": null,
+      "running_style": null
+    },
+    {
+      "level": "INFO",
+      "stage": "SKILL_DETAIL",
+      "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/110401211",
+      "message": "진행률 1700/1751 / 성공 1700",
+      "skill_id": 110401211,
       "course_id": null,
       "running_style": null
     },
@@ -204,7 +330,7 @@
       "level": "INFO",
       "stage": "KO_NAME_MATCH",
       "url": "",
-      "message": "한국어 스킬명 매칭 완료: 1727/1727개",
+      "message": "한국어 스킬명 매칭 완료: 1751/1751개",
       "skill_id": null,
       "course_id": null,
       "running_style": null
@@ -213,7 +339,7 @@
       "level": "INFO",
       "stage": "RESUME",
       "url": "u_tools_db\\margin.json",
-      "message": "기존 margin 데이터 4139개 불러옴",
+      "message": "기존 margin 데이터 6605개 불러옴",
       "skill_id": null,
       "course_id": null,
       "running_style": null
@@ -222,7 +348,7 @@
       "level": "INFO",
       "stage": "COURSE_EFFECT",
       "url": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/10807/effects/runner",
-      "message": "효과 데이터 318개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
+      "message": "효과 데이터 325개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
       "skill_id": null,
       "course_id": 10807,
       "running_style": "runner"
@@ -231,7 +357,7 @@
       "level": "INFO",
       "stage": "COURSE_EFFECT",
       "url": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/10807/effects/leader",
-      "message": "효과 데이터 384개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
+      "message": "효과 데이터 396개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
       "skill_id": null,
       "course_id": 10807,
       "running_style": "leader"
@@ -240,7 +366,7 @@
       "level": "INFO",
       "stage": "COURSE_EFFECT",
       "url": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/10807/effects/betweener",
-      "message": "효과 데이터 379개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
+      "message": "효과 데이터 395개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
       "skill_id": null,
       "course_id": 10807,
       "running_style": "betweener"
@@ -249,7 +375,7 @@
       "level": "INFO",
       "stage": "COURSE_EFFECT",
       "url": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/10807/effects/chaser",
-      "message": "효과 데이터 362개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
+      "message": "효과 데이터 374개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
       "skill_id": null,
       "course_id": 10807,
       "running_style": "chaser"
@@ -258,7 +384,7 @@
       "level": "INFO",
       "stage": "COURSE_EFFECT",
       "url": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/10302/effects/runner",
-      "message": "효과 데이터 233개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
+      "message": "효과 데이터 235개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
       "skill_id": null,
       "course_id": 10302,
       "running_style": "runner"
@@ -267,7 +393,7 @@
       "level": "INFO",
       "stage": "COURSE_EFFECT",
       "url": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/10302/effects/leader",
-      "message": "효과 데이터 270개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
+      "message": "효과 데이터 273개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
       "skill_id": null,
       "course_id": 10302,
       "running_style": "leader"
@@ -276,7 +402,7 @@
       "level": "INFO",
       "stage": "COURSE_EFFECT",
       "url": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/10302/effects/betweener",
-      "message": "효과 데이터 266개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
+      "message": "효과 데이터 269개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
       "skill_id": null,
       "course_id": 10302,
       "running_style": "betweener"
@@ -285,7 +411,7 @@
       "level": "INFO",
       "stage": "COURSE_EFFECT",
       "url": "https://xn--gck1f423k.xn--1bvt37a.tools/race/courses/10302/effects/chaser",
-      "message": "효과 데이터 254개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
+      "message": "효과 데이터 257개 수집 (고유=R 기준 / 일반=표시 스킬 ID 기준)",
       "skill_id": null,
       "course_id": 10302,
       "running_style": "chaser"

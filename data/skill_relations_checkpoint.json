@@ -506,7 +506,8 @@
     "upper_lower_skill_ids": [
       900261,
       102601111,
-      102601211
+      102601211,
+      102601311
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -1210,6 +1211,17 @@
     "evolution_from_skill_ids": [],
     "related_skill_ids": []
   },
+  "100971": {
+    "upper_lower_skill_ids": [
+      900971,
+      109701111,
+      109701211,
+      109701221
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
   "100981": {
     "upper_lower_skill_ids": [
       900981,
@@ -1382,6 +1394,7 @@
     "upper_lower_skill_ids": [
       901191,
       111901111,
+      111901121,
       111901211
     ],
     "evolution_to_skill_ids": [],
@@ -2242,6 +2255,16 @@
     "evolution_from_skill_ids": [],
     "related_skill_ids": []
   },
+  "110911": {
+    "upper_lower_skill_ids": [
+      910911,
+      109102111,
+      109102211
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
   "110981": {
     "upper_lower_skill_ids": [
       910981,
@@ -2288,6 +2311,17 @@
       911071,
       110702111,
       110702211
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "111091": {
+    "upper_lower_skill_ids": [
+      911091,
+      110902111,
+      110902211,
+      92111091
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -2448,6 +2482,7 @@
     "upper_lower_skill_ids": [
       920451,
       104503111,
+      104503121,
       104503211
     ],
     "evolution_to_skill_ids": [],
@@ -2553,7 +2588,8 @@
       200012,
       200013,
       106701211,
-      111901111
+      111901111,
+      111901121
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -3766,7 +3802,8 @@
       407031,
       409041,
       411041,
-      413041
+      413041,
+      415041
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -4062,6 +4099,7 @@
       103802211,
       104101111,
       105302211,
+      112102111,
       408051
     ],
     "evolution_to_skill_ids": [],
@@ -6669,6 +6707,7 @@
       102902111,
       103202211,
       104503111,
+      104503121,
       108602111,
       109501111,
       111201111
@@ -6705,6 +6744,7 @@
   "202391": {
     "upper_lower_skill_ids": [
       202392,
+      102601311,
       106601111,
       110702211
     ],
@@ -6726,6 +6766,7 @@
       108501211,
       108502111,
       112101211,
+      112102211,
       408021
     ],
     "evolution_to_skill_ids": [],
@@ -6857,6 +6898,7 @@
     "upper_lower_skill_ids": [
       202472,
       101602111,
+      102903111,
       107202211,
       107602211,
       108802111
@@ -7004,7 +7046,8 @@
   "202551": {
     "upper_lower_skill_ids": [
       202552,
-      100503111
+      100503111,
+      415011
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -7273,7 +7316,8 @@
       109001111,
       110801111,
       111701211,
-      411031
+      411031,
+      415031
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -7349,7 +7393,8 @@
     "upper_lower_skill_ids": [
       202752,
       106103211,
-      106103221
+      106103221,
+      415061
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -8075,6 +8120,7 @@
   "203201": {
     "upper_lower_skill_ids": [
       203202,
+      100903111,
       102403211,
       108702111
     ],
@@ -8297,6 +8343,7 @@
   "203381": {
     "upper_lower_skill_ids": [
       203382,
+      100903211,
       110402111
     ],
     "evolution_to_skill_ids": [],
@@ -8481,7 +8528,8 @@
   "203501": {
     "upper_lower_skill_ids": [
       203502,
-      410011
+      410011,
+      415021
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -8580,7 +8628,9 @@
   },
   "203591": {
     "upper_lower_skill_ids": [
-      203592
+      203592,
+      107501211,
+      107501221
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -8714,6 +8764,7 @@
     "upper_lower_skill_ids": [
       203672,
       104003211,
+      110802111,
       113001111
     ],
     "evolution_to_skill_ids": [],
@@ -8843,6 +8894,128 @@
   },
   "203772": {
     "upper_lower_skill_ids": [],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203781": {
+    "upper_lower_skill_ids": [],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203791": {
+    "upper_lower_skill_ids": [
+      203792,
+      109701111,
+      111602111
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203792": {
+    "upper_lower_skill_ids": [
+      203791
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203801": {
+    "upper_lower_skill_ids": [
+      203802,
+      109701211,
+      109701221
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203802": {
+    "upper_lower_skill_ids": [
+      203801
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203812": {
+    "upper_lower_skill_ids": [],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203822": {
+    "upper_lower_skill_ids": [],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203831": {
+    "upper_lower_skill_ids": [
+      203832,
+      111801211
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203832": {
+    "upper_lower_skill_ids": [
+      203831
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203841": {
+    "upper_lower_skill_ids": [
+      203842,
+      111801111
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203842": {
+    "upper_lower_skill_ids": [
+      203841
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203851": {
+    "upper_lower_skill_ids": [
+      203852,
+      113501211,
+      113501221
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203852": {
+    "upper_lower_skill_ids": [
+      203851
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203861": {
+    "upper_lower_skill_ids": [
+      203862
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "203862": {
+    "upper_lower_skill_ids": [
+      203861
+    ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
     "related_skill_ids": []
@@ -10172,6 +10345,14 @@
     "evolution_from_skill_ids": [],
     "related_skill_ids": []
   },
+  "900971": {
+    "upper_lower_skill_ids": [
+      100971
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
   "900981": {
     "upper_lower_skill_ids": [
       100981
@@ -10964,6 +11145,14 @@
     "evolution_from_skill_ids": [],
     "related_skill_ids": []
   },
+  "910911": {
+    "upper_lower_skill_ids": [
+      110911
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
   "910981": {
     "upper_lower_skill_ids": [
       110981
@@ -11184,6 +11373,14 @@
   "920681": {
     "upper_lower_skill_ids": [
       120681
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "92111091": {
+    "upper_lower_skill_ids": [
+      911091
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -11708,6 +11905,17 @@
     "evolution_from_skill_ids": [],
     "related_skill_ids": []
   },
+  "100902121": {
+    "upper_lower_skill_ids": [
+      110091,
+      201281,
+      100902111,
+      100902211
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
   "100902211": {
     "upper_lower_skill_ids": [
       110091,
@@ -11869,6 +12077,17 @@
       202491,
       101202111,
       101202221
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "101202221": {
+    "upper_lower_skill_ids": [
+      110121,
+      202491,
+      101202111,
+      101202211
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -12585,7 +12804,8 @@
     "upper_lower_skill_ids": [
       100261,
       200531,
-      102601211
+      102601211,
+      102601311
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -12595,7 +12815,8 @@
     "upper_lower_skill_ids": [
       100261,
       200711,
-      102601111
+      102601111,
+      102601311
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -12671,6 +12892,17 @@
       202171,
       102702111,
       102702221
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "102702221": {
+    "upper_lower_skill_ids": [
+      110271,
+      202171,
+      102702111,
+      102702211
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -13627,6 +13859,7 @@
     "upper_lower_skill_ids": [
       120451,
       202371,
+      104503121,
       104503211
     ],
     "evolution_to_skill_ids": [],
@@ -13637,7 +13870,8 @@
     "upper_lower_skill_ids": [
       120451,
       202481,
-      104503111
+      104503111,
+      104503121
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -15485,6 +15719,26 @@
     "evolution_from_skill_ids": [],
     "related_skill_ids": []
   },
+  "108802111": {
+    "upper_lower_skill_ids": [
+      110881,
+      202471,
+      108802211
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "108802211": {
+    "upper_lower_skill_ids": [
+      110881,
+      203741,
+      108802111
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
   "108901111": {
     "upper_lower_skill_ids": [
       100891,
@@ -15500,6 +15754,26 @@
       100891,
       200511,
       108901111
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "108902111": {
+    "upper_lower_skill_ids": [
+      110891,
+      202761,
+      108902211
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "108902211": {
+    "upper_lower_skill_ids": [
+      110891,
+      203711,
+      108902111
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -15540,6 +15814,26 @@
       100911,
       202121,
       109101111
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "109102111": {
+    "upper_lower_skill_ids": [
+      110911,
+      203431,
+      109102211
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "109102211": {
+    "upper_lower_skill_ids": [
+      110911,
+      202641,
+      109102111
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -15615,6 +15909,39 @@
       100961,
       202121,
       109601111
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "109701111": {
+    "upper_lower_skill_ids": [
+      100971,
+      203791,
+      109701211,
+      109701221
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "109701211": {
+    "upper_lower_skill_ids": [
+      100971,
+      203801,
+      109701111,
+      109701221
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
+  "109701221": {
+    "upper_lower_skill_ids": [
+      100971,
+      203801,
+      109701111,
+      109701211
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],
@@ -15770,6 +16097,17 @@
     "evolution_from_skill_ids": [],
     "related_skill_ids": []
   },
+  "110201221": {
+    "upper_lower_skill_ids": [
+      101021,
+      202541,
+      110201111,
+      110201211
+    ],
+    "evolution_to_skill_ids": [],
+    "evolution_from_skill_ids": [],
+    "related_skill_ids": []
+  },
   "110401111": {
     "upper_lower_skill_ids": [
       101041,
@@ -15785,491 +16123,6 @@
       101041,
       202461,
       110401111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110402111": {
-    "upper_lower_skill_ids": [
-      111041,
-      203381,
-      110402211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110402211": {
-    "upper_lower_skill_ids": [
-      111041,
-      203391,
-      110402111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110501111": {
-    "upper_lower_skill_ids": [
-      101051,
-      201701,
-      110501211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110501211": {
-    "upper_lower_skill_ids": [
-      101051,
-      202601,
-      110501111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110502111": {
-    "upper_lower_skill_ids": [
-      111051,
-      202601,
-      110502211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110502211": {
-    "upper_lower_skill_ids": [
-      111051,
-      201632,
-      110502111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110601111": {
-    "upper_lower_skill_ids": [
-      101061,
-      201421,
-      110601121,
-      110601211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110601121": {
-    "upper_lower_skill_ids": [
-      101061,
-      201421,
-      110601111,
-      110601211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110601211": {
-    "upper_lower_skill_ids": [
-      101061,
-      202641,
-      110601111,
-      110601121
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110701111": {
-    "upper_lower_skill_ids": [
-      101071,
-      200541,
-      110701211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110701211": {
-    "upper_lower_skill_ids": [
-      101071,
-      201612,
-      110701111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110702111": {
-    "upper_lower_skill_ids": [
-      111071,
-      202461,
-      110702211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110702211": {
-    "upper_lower_skill_ids": [
-      111071,
-      202391,
-      110702111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110801111": {
-    "upper_lower_skill_ids": [
-      101081,
-      202721,
-      110801211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110801211": {
-    "upper_lower_skill_ids": [
-      101081,
-      202871,
-      110801111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110901111": {
-    "upper_lower_skill_ids": [
-      101091,
-      202501,
-      110901121,
-      110901211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "110901211": {
-    "upper_lower_skill_ids": [
-      101091,
-      201901,
-      110901111,
-      110901121
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111001111": {
-    "upper_lower_skill_ids": [
-      101101,
-      201701,
-      111001211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111001211": {
-    "upper_lower_skill_ids": [
-      101101,
-      203171,
-      111001111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111002111": {
-    "upper_lower_skill_ids": [
-      111101,
-      202431,
-      111002211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111002211": {
-    "upper_lower_skill_ids": [
-      111101,
-      203051,
-      111002111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111101111": {
-    "upper_lower_skill_ids": [
-      101111,
-      202101,
-      111101211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111101211": {
-    "upper_lower_skill_ids": [
-      101111,
-      203331,
-      111101111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111501111": {
-    "upper_lower_skill_ids": [
-      101151,
-      202871,
-      111501211,
-      111501221
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111501211": {
-    "upper_lower_skill_ids": [
-      101151,
-      203511,
-      111501111,
-      111501221
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111501221": {
-    "upper_lower_skill_ids": [
-      101151,
-      203511,
-      111501111,
-      111501211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111601111": {
-    "upper_lower_skill_ids": [
-      101161,
-      200491,
-      111601211,
-      111601221
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111601211": {
-    "upper_lower_skill_ids": [
-      101161,
-      203121,
-      111601111,
-      111601221
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111601221": {
-    "upper_lower_skill_ids": [
-      101161,
-      203121,
-      111601111,
-      111601211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111701111": {
-    "upper_lower_skill_ids": [
-      101171,
-      202931,
-      111701121,
-      111701211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111701211": {
-    "upper_lower_skill_ids": [
-      101171,
-      202721,
-      111701111,
-      111701121
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111901111": {
-    "upper_lower_skill_ids": [
-      101191,
-      200014,
-      111901211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "111901211": {
-    "upper_lower_skill_ids": [
-      101191,
-      203001,
-      111901111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "112001111": {
-    "upper_lower_skill_ids": [
-      101201,
-      200963,
-      112001121,
-      112001211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "112001211": {
-    "upper_lower_skill_ids": [
-      101201,
-      201243,
-      112001111,
-      112001121
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "112101111": {
-    "upper_lower_skill_ids": [
-      101211,
-      202921,
-      112101211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "112101211": {
-    "upper_lower_skill_ids": [
-      101211,
-      202401,
-      112101111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "112401111": {
-    "upper_lower_skill_ids": [
-      101241,
-      202411,
-      112401211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "112401211": {
-    "upper_lower_skill_ids": [
-      101241,
-      203131,
-      112401111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "112701111": {
-    "upper_lower_skill_ids": [
-      101271,
-      200741,
-      112701211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "112701211": {
-    "upper_lower_skill_ids": [
-      101271,
-      202481,
-      112701111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "113101111": {
-    "upper_lower_skill_ids": [
-      101311,
-      203041,
-      113101211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "113101211": {
-    "upper_lower_skill_ids": [
-      101311,
-      203541,
-      113101111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "113201111": {
-    "upper_lower_skill_ids": [
-      101321,
-      203621,
-      113201211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "113201211": {
-    "upper_lower_skill_ids": [
-      101321,
-      203631,
-      113201111
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "113301111": {
-    "upper_lower_skill_ids": [
-      101331,
-      202981,
-      113301211
-    ],
-    "evolution_to_skill_ids": [],
-    "evolution_from_skill_ids": [],
-    "related_skill_ids": []
-  },
-  "113301211": {
-    "upper_lower_skill_ids": [
-      101331,
-      203441,
-      113301111
     ],
     "evolution_to_skill_ids": [],
     "evolution_from_skill_ids": [],

@@ -3162,7 +3162,7 @@
     "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/100261",
     "name_jp": "G00 1st.F∞;",
     "name_kana": null,
-    "description": "出遅れていない場合最終直線で3番手以内だと速度が上がる先団をキープしていた場合はすごく上がる",
+    "description": "最終直線で3番手以内だと速度が上がる前方をキープしていた場合はすごく上がる",
     "category": "固有",
     "rarity": "SSR（★★★）",
     "pt": null,
@@ -3170,7 +3170,7 @@
       "発動条件",
       ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
       "チャンミ条件",
-      "1位 ~ 2位",
+      "1位 ~ 3位",
       "1",
       "2",
       "3",
@@ -3180,16 +3180,13 @@
       "7",
       "8",
       "9",
-      "出遅れ",
-      "なし",
       "順位",
       "3位以内",
       "最終直線",
       "-",
       "レース前半指定の順位以内を維持",
-      "20%以上",
-      "OR",
-      "1位 ~ 3位"
+      "50%以上",
+      "OR"
     ],
     "effects": [
       {
@@ -3224,7 +3221,8 @@
       "upper_lower_skill_ids": [
         900261,
         102601111,
-        102601211
+        102601211,
+        102601311
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -7952,6 +7950,85 @@
     },
     "skill_name_ko": "지소기적, 백전불태"
   },
+  "100971": {
+    "skill_id": 100971,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/100971",
+    "name_jp": "スカーレットリリィの高揚",
+    "name_kana": null,
+    "description": "残り300m地点で中団だと速度がすごく上がる、または中距離レースで「衝動」が発動していると終盤以降のコーナーで順位によらず加速力が上がる",
+    "category": "固有",
+    "rarity": "SSR（★★★）",
+    "pt": null,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "レースの距離",
+      "中距離",
+      "指定のスキルを発動済",
+      "衝動",
+      "フェーズ",
+      "終盤以降",
+      "コーナー",
+      "-",
+      "OR",
+      "チャンミ条件",
+      "2位 ~ 6位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "順位割合",
+      "20~70%",
+      "残り距離",
+      "299~301m"
+    ],
+    "effects": [
+      {
+        "name": "加速度",
+        "value": 0.4,
+        "raw_value": "0.4[m/s²]"
+      },
+      {
+        "name": "継続時間",
+        "value": 4.0,
+        "raw_value": "4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      },
+      {
+        "name": "目標速度",
+        "value": 0.45,
+        "raw_value": "0.45[m/s]"
+      }
+    ],
+    "duration": "4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "なし",
+    "popularity_bonus": [
+      "30（スピード）、30（パワー）"
+    ],
+    "acquisition": [],
+    "relations": {
+      "upper_lower_skill_ids": [
+        900971,
+        109701111,
+        109701211,
+        109701221
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "스칼렛 릴리의 고양"
+  },
   "100981": {
     "skill_id": 100981,
     "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/100981",
@@ -8867,8 +8944,8 @@
     "conditions": [
       "発動条件",
       ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
-      "リグヒ条件",
-      "2位 ~ 6位",
+      "チャンミ条件",
+      "2位 ~ 5位",
       "1",
       "2",
       "3",
@@ -8878,9 +8955,6 @@
       "7",
       "8",
       "9",
-      "10",
-      "11",
-      "12",
       "順位割合",
       "20~50%",
       "走行距離",
@@ -9220,6 +9294,7 @@
       "upper_lower_skill_ids": [
         901191,
         111901111,
+        111901121,
         111901211
       ],
       "evolution_to_skill_ids": [],
@@ -15091,8 +15166,8 @@
     "conditions": [
       "発動条件",
       ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
-      "リグヒ条件",
-      "2位 ~ 8位",
+      "チャンミ条件",
+      "2位 ~ 6位",
       "1",
       "2",
       "3",
@@ -15102,9 +15177,6 @@
       "7",
       "8",
       "9",
-      "10",
-      "11",
-      "12",
       "レースの距離",
       "3000mより短い",
       "走行距離",
@@ -15159,6 +15231,82 @@
       "related_skill_ids": []
     },
     "skill_name_ko": "Tidebreaker"
+  },
+  "110911": {
+    "skill_id": 110911,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/110911",
+    "name_jp": "ジュ・テーム☆バカンス！",
+    "name_kana": null,
+    "description": "レース後半の第3コーナーで中団だと速度が少し上がる2000mのレースでそこが上り坂なら速度を上げ続ける",
+    "category": "固有",
+    "rarity": "SSR（★★★）",
+    "pt": null,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "4位 ~ 8位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "走行距離",
+      "50%以降",
+      "コーナー",
+      "第3コーナー",
+      "順位割合",
+      "40~90%",
+      "坂",
+      "上り坂",
+      "レースの距離",
+      "2000m",
+      "OR"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.35,
+        "raw_value": "0.35[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 6.0,
+        "raw_value": "6秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      },
+      {
+        "name": "OR",
+        "value": 0.25,
+        "raw_value": "0.25[m/s]"
+      }
+    ],
+    "duration": "6秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "なし",
+    "popularity_bonus": [
+      "60（スピード）"
+    ],
+    "acquisition": [],
+    "relations": {
+      "upper_lower_skill_ids": [
+        910911,
+        109102111,
+        109102211
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "주・템~므☆바캉스!"
   },
   "110981": {
     "skill_id": 110981,
@@ -16762,6 +16910,7 @@
       "upper_lower_skill_ids": [
         920451,
         104503111,
+        104503121,
         104503211
       ],
       "evolution_to_skill_ids": [],
@@ -17386,7 +17535,8 @@
         200012,
         200013,
         106701211,
-        111901111
+        111901111,
+        111901121
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -22972,7 +23122,8 @@
         407031,
         409041,
         411041,
-        413041
+        413041,
+        415041
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -24649,6 +24800,7 @@
         103802211,
         104101111,
         105302211,
+        112102111,
         408051
       ],
       "evolution_to_skill_ids": [],
@@ -40724,6 +40876,7 @@
         102902111,
         103202211,
         104503111,
+        104503121,
         108602111,
         109501111,
         111201111
@@ -40979,6 +41132,7 @@
     "relations": {
       "upper_lower_skill_ids": [
         202392,
+        102601311,
         106601111,
         110702211
       ],
@@ -41111,6 +41265,7 @@
         108501211,
         108502111,
         112101211,
+        112102211,
         408021
       ],
       "evolution_to_skill_ids": [],
@@ -42024,6 +42179,7 @@
       "upper_lower_skill_ids": [
         202472,
         101602111,
+        102903111,
         107202211,
         107602211,
         108802111
@@ -42978,7 +43134,8 @@
     "relations": {
       "upper_lower_skill_ids": [
         202552,
-        100503111
+        100503111,
+        415011
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -44736,7 +44893,8 @@
         109001111,
         110801111,
         111701211,
-        411031
+        411031,
+        415031
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -45154,7 +45312,8 @@
       "upper_lower_skill_ids": [
         202752,
         106103211,
-        106103221
+        106103221,
+        415061
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -50233,6 +50392,7 @@
     "relations": {
       "upper_lower_skill_ids": [
         203202,
+        100903111,
         102403211,
         108702111
       ],
@@ -51901,6 +52061,7 @@
     "relations": {
       "upper_lower_skill_ids": [
         203382,
+        100903211,
         110402111
       ],
       "evolution_to_skill_ids": [],
@@ -53279,7 +53440,8 @@
     "relations": {
       "upper_lower_skill_ids": [
         203502,
-        410011
+        410011,
+        415021
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -54086,7 +54248,9 @@
     ],
     "relations": {
       "upper_lower_skill_ids": [
-        203592
+        203592,
+        107501211,
+        107501221
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -54958,6 +55122,7 @@
       "upper_lower_skill_ids": [
         203672,
         104003211,
+        110802111,
         113001111
       ],
       "evolution_to_skill_ids": [],
@@ -55869,6 +56034,919 @@
     },
     "skill_name_ko": "주눅 들지 않는 마음"
   },
+  "203781": {
+    "skill_id": 203781,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203781",
+    "name_jp": "衝動",
+    "name_kana": null,
+    "description": "全ての基礎能力がわずかに上がる＜差し・芝＞",
+    "category": "パッシブ",
+    "rarity": "R",
+    "pt": 320,
+    "conditions": [
+      "発動条件",
+      "作戦",
+      "差し",
+      "コース",
+      "芝"
+    ],
+    "effects": [
+      {
+        "name": "全基礎能力上昇",
+        "value": 20.0,
+        "raw_value": "20"
+      }
+    ],
+    "duration": "-",
+    "cooldown": "-",
+    "wisdom_check": "なし",
+    "popularity_bonus": [
+      "20（スピード）、20（スタミナ）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "충동"
+  },
+  "203791": {
+    "skill_id": 203791,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203791",
+    "name_jp": "闘争本能",
+    "name_kana": null,
+    "description": "最終コーナー前の第3コーナーのどこかで中団以降だと前に出る＜マイル/中距離＞",
+    "category": "特定条件",
+    "rarity": "SR",
+    "pt": 180,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "4位 ~ 9位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "レースの距離",
+      "マイル",
+      "対象コーナーのどこか",
+      "第3コーナー",
+      "順位割合",
+      "40%以下",
+      "OR",
+      "中距離"
+    ],
+    "effects": [
+      {
+        "name": "即時速度上昇",
+        "value": 0.35,
+        "raw_value": "0.35[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 3.0,
+        "raw_value": "3秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "3秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "60（パワー）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203792,
+        109701111,
+        111602111
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "투쟁 본능"
+  },
+  "203792": {
+    "skill_id": 203792,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203792",
+    "name_jp": "好戦的",
+    "name_kana": null,
+    "description": "最終コーナー前の第3コーナーのどこかで中団以降だとわずかに前に出る＜マイル/中距離＞",
+    "category": "特定条件",
+    "rarity": "R",
+    "pt": 180,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "4位 ~ 9位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "レースの距離",
+      "マイル",
+      "対象コーナーのどこか",
+      "第3コーナー",
+      "順位割合",
+      "40%以下",
+      "OR",
+      "中距離"
+    ],
+    "effects": [
+      {
+        "name": "即時速度上昇",
+        "value": 0.15,
+        "raw_value": "0.15[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 3.0,
+        "raw_value": "3秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "3秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "20（パワー）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203791
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "호전적"
+  },
+  "203801": {
+    "skill_id": 203801,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203801",
+    "name_jp": "解き放つ情念",
+    "name_kana": null,
+    "description": "レース中盤のどこかで速度が少し上がるその後レース終盤のどこかで少し前に出る＜マイル/中距離＞",
+    "category": "中盤",
+    "rarity": "SR",
+    "pt": 200,
+    "conditions": [
+      "発動条件",
+      "レースの距離",
+      "マイル",
+      "対象フェーズのどこか",
+      "中盤",
+      "OR",
+      "中距離",
+      "AFTER",
+      "他効果を発動済",
+      "-",
+      "終盤"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.25,
+        "raw_value": "0.25[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 2.4,
+        "raw_value": "2.4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "2.4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "30（スピード）、30（パワー）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203802,
+        109701211,
+        109701221
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "해방한 정념"
+  },
+  "203802": {
+    "skill_id": 203802,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203802",
+    "name_jp": "想い焦がれて",
+    "name_kana": null,
+    "description": "レース中盤のどこかで速度がちょっと上がる、その後レース終盤のどこかでちょっと前に出る＜マイル/中距離＞",
+    "category": "中盤",
+    "rarity": "R",
+    "pt": 200,
+    "conditions": [
+      "発動条件",
+      "レースの距離",
+      "マイル",
+      "対象フェーズのどこか",
+      "中盤",
+      "OR",
+      "中距離",
+      "AFTER",
+      "他効果を発動済",
+      "-",
+      "終盤"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.05,
+        "raw_value": "0.05[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 2.4,
+        "raw_value": "2.4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "2.4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "10（スピード）、10（パワー）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203801
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "간절한 마음"
+  },
+  "203812": {
+    "skill_id": 203812,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203812",
+    "name_jp": "精神力",
+    "name_kana": null,
+    "description": "スピードが十二分に高いとスピードがわずかに上がる、パワーも十二分なら少し上がる＜差し・中距離＞",
+    "category": "パッシブ",
+    "rarity": "R",
+    "pt": 120,
+    "conditions": [
+      "発動条件",
+      "作戦",
+      "差し",
+      "レースの距離",
+      "中距離",
+      "スピード",
+      "1200以上",
+      "パワー",
+      "OR",
+      "1200より下"
+    ],
+    "effects": [
+      {
+        "name": "スピード",
+        "value": 40.0,
+        "raw_value": "40"
+      },
+      {
+        "name": "OR",
+        "value": 20.0,
+        "raw_value": "20"
+      }
+    ],
+    "duration": "-",
+    "cooldown": "-",
+    "wisdom_check": "なし",
+    "popularity_bonus": [
+      "20（スピード）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "정신력"
+  },
+  "203822": {
+    "skill_id": 203822,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203822",
+    "name_jp": "内なる獣",
+    "name_kana": null,
+    "description": "終盤以降の最終直線でわずかに前に出るレース終盤突入時まで中団以降をキープしていた場合少し前に出る＜差し・中距離＞",
+    "category": "終盤",
+    "rarity": "R",
+    "pt": 180,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "4位 ~ 9位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "走行距離",
+      "66%以降",
+      "レース前半指定の順位以外を維持",
+      "40%以下",
+      "＋",
+      "作戦",
+      "差し",
+      "レースの距離",
+      "中距離",
+      "フェーズ",
+      "終盤以降",
+      "最終直線",
+      "-",
+      "OR"
+    ],
+    "effects": [
+      {
+        "name": "即時速度上昇",
+        "value": 0.25,
+        "raw_value": "0.25[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 2.4,
+        "raw_value": "2.4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      },
+      {
+        "name": "OR",
+        "value": 0.15,
+        "raw_value": "0.15[m/s]"
+      }
+    ],
+    "duration": "2.4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "30（パワー）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "내면의 짐승"
+  },
+  "203831": {
+    "skill_id": 203831,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203831",
+    "name_jp": "天賦の才",
+    "name_kana": null,
+    "description": "レース終盤始めの早めのどこかで中団以降だと加速力が上がる＜差し・中距離＞",
+    "category": "終盤",
+    "rarity": "SR",
+    "pt": 170,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "4位 ~ 9位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "作戦",
+      "差し",
+      "レースの距離",
+      "中距離",
+      "対象フェーズ25%のどこか",
+      "終盤",
+      "順位割合",
+      "40%以下"
+    ],
+    "effects": [
+      {
+        "name": "加速度",
+        "value": 0.4,
+        "raw_value": "0.4[m/s²]"
+      },
+      {
+        "name": "継続時間",
+        "value": 1.2,
+        "raw_value": "1.2秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "1.2秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "60（パワー）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203832,
+        111801211
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "천부적인 재능"
+  },
+  "203832": {
+    "skill_id": 203832,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203832",
+    "name_jp": "頂を目指して",
+    "name_kana": null,
+    "description": "レース終盤始めの早めのどこかで中団以降だと加速力がわずかに上がる＜差し・中距離＞",
+    "category": "終盤",
+    "rarity": "R",
+    "pt": 170,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "4位 ~ 9位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "作戦",
+      "差し",
+      "レースの距離",
+      "中距離",
+      "対象フェーズ25%のどこか",
+      "終盤",
+      "順位割合",
+      "40%以下"
+    ],
+    "effects": [
+      {
+        "name": "加速度",
+        "value": 0.2,
+        "raw_value": "0.2[m/s²]"
+      },
+      {
+        "name": "継続時間",
+        "value": 1.2,
+        "raw_value": "1.2秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "1.2秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "20（パワー）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203831
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "정점을 향해"
+  },
+  "203841": {
+    "skill_id": 203841,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203841",
+    "name_jp": "才色兼備",
+    "name_kana": null,
+    "description": "レース中盤のどこかで中団以降だとしばらくの間速度が少し上がる＜中距離＞",
+    "category": "中盤",
+    "rarity": "SR",
+    "pt": 160,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "4位 ~ 9位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "レースの距離",
+      "中距離",
+      "対象フェーズのどこか",
+      "中盤",
+      "順位割合",
+      "40%以下"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.25,
+        "raw_value": "0.25[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 4.0,
+        "raw_value": "4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "60（スピード）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203842,
+        111801111
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "재색겸비"
+  },
+  "203842": {
+    "skill_id": 203842,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203842",
+    "name_jp": "優等生",
+    "name_kana": null,
+    "description": "レース中盤のどこかで中団以降だとしばらくの間速度がちょっと上がる＜中距離＞",
+    "category": "中盤",
+    "rarity": "R",
+    "pt": 160,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "4位 ~ 9位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "レースの距離",
+      "中距離",
+      "対象フェーズのどこか",
+      "中盤",
+      "順位割合",
+      "40%以下"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.05,
+        "raw_value": "0.05[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 4.0,
+        "raw_value": "4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "20（スピード）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203841
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "우등생"
+  },
+  "203851": {
+    "skill_id": 203851,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203851",
+    "name_jp": "好奇心",
+    "name_kana": null,
+    "description": "レース中盤のどこかで速度が上がる",
+    "category": "中盤",
+    "rarity": "SR",
+    "pt": 180,
+    "conditions": [
+      "発動条件",
+      "対象フェーズのどこか",
+      "中盤"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.35,
+        "raw_value": "0.35[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 2.4,
+        "raw_value": "2.4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "2.4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "60（スピード）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203852,
+        113501211,
+        113501221
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "호기심"
+  },
+  "203852": {
+    "skill_id": 203852,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203852",
+    "name_jp": "心惹かれて",
+    "name_kana": null,
+    "description": "レース中盤のどこかで速度がわずかに上がる",
+    "category": "中盤",
+    "rarity": "R",
+    "pt": 180,
+    "conditions": [
+      "発動条件",
+      "対象フェーズのどこか",
+      "中盤"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.15,
+        "raw_value": "0.15[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 2.4,
+        "raw_value": "2.4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "2.4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "20（スピード）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203851
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "끌리는 마음"
+  },
+  "203861": {
+    "skill_id": 203861,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203861",
+    "name_jp": "自由奔放",
+    "name_kana": null,
+    "description": "レース序盤または中盤に追い抜かれるか競り合うと前に出る＜中距離＞",
+    "category": "特定条件",
+    "rarity": "SR",
+    "pt": 180,
+    "conditions": [
+      "発動条件",
+      "レースの距離",
+      "中距離",
+      "フェーズ",
+      "中盤以前",
+      "発動可能タイミング",
+      "5秒以降",
+      "順位を下げたとき",
+      "-",
+      "OR",
+      "競り合い秒数",
+      "2秒以上"
+    ],
+    "effects": [
+      {
+        "name": "即時速度上昇",
+        "value": 0.35,
+        "raw_value": "0.35[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 3.0,
+        "raw_value": "3秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "3秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "60（パワー）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203862
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "자유분방"
+  },
+  "203862": {
+    "skill_id": 203862,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/203862",
+    "name_jp": "気ままな足取り",
+    "name_kana": null,
+    "description": "レース序盤または中盤に追い抜かれるか競り合うとわずかに前に出る＜中距離＞",
+    "category": "特定条件",
+    "rarity": "R",
+    "pt": 180,
+    "conditions": [
+      "発動条件",
+      "レースの距離",
+      "中距離",
+      "フェーズ",
+      "中盤以前",
+      "発動可能タイミング",
+      "5秒以降",
+      "順位を下げたとき",
+      "-",
+      "OR",
+      "競り合い秒数",
+      "2秒以上"
+    ],
+    "effects": [
+      {
+        "name": "即時速度上昇",
+        "value": 0.15,
+        "raw_value": "0.15[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 3.0,
+        "raw_value": "3秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "3秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "20（パワー）"
+    ],
+    "acquisition": [
+      "取得方法"
+    ],
+    "relations": {
+      "upper_lower_skill_ids": [
+        203861
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "자유로운 발걸음"
+  },
   "210011": {
     "skill_id": 210011,
     "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/210011",
@@ -56448,7 +57526,9 @@
     "popularity_bonus": [
       "15（賢さ）、15（パワー）"
     ],
-    "acquisition": [],
+    "acquisition": [
+      "取得方法"
+    ],
     "relations": {
       "upper_lower_skill_ids": [
         210051
@@ -61726,7 +62806,7 @@
     "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/900261",
     "name_jp": "<継承>G00 1st.F∞;",
     "name_kana": null,
-    "description": "出遅れていない場合最終直線で3番手以内だと速度がわずかに上がる先団をキープしていた場合は少し上がる",
+    "description": "最終直線で3番手以内だと速度がわずかに上がる前方をキープしていた場合は少し上がる",
     "category": "固有",
     "rarity": "R",
     "pt": 200,
@@ -61734,7 +62814,7 @@
       "発動条件",
       ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
       "チャンミ条件",
-      "1位 ~ 2位",
+      "1位 ~ 3位",
       "1",
       "2",
       "3",
@@ -61744,16 +62824,13 @@
       "7",
       "8",
       "9",
-      "出遅れ",
-      "なし",
       "順位",
       "3位以内",
       "最終直線",
       "-",
       "レース前半指定の順位以内を維持",
-      "20%以上",
-      "OR",
-      "1位 ~ 3位"
+      "50%以上",
+      "OR"
     ],
     "effects": [
       {
@@ -66328,6 +67405,68 @@
     },
     "skill_name_ko": "지소기적, 백전불태"
   },
+  "900971": {
+    "skill_id": 900971,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/900971",
+    "name_jp": "<継承>スカーレットリリィの高揚",
+    "name_kana": null,
+    "description": "残り300m地点で中団だと速度が少し上がる",
+    "category": "固有",
+    "rarity": "R",
+    "pt": 200,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "2位 ~ 6位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "順位割合",
+      "20~70%",
+      "残り距離",
+      "299~301m"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.25,
+        "raw_value": "0.25[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 3.0,
+        "raw_value": "3秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "3秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "15（スピード）"
+    ],
+    "acquisition": [],
+    "relations": {
+      "upper_lower_skill_ids": [
+        100971
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "스칼렛 릴리의 고양"
+  },
   "900981": {
     "skill_id": 900981,
     "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/900981",
@@ -67172,8 +68311,8 @@
     "conditions": [
       "発動条件",
       ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
-      "リグヒ条件",
-      "2位 ~ 6位",
+      "チャンミ条件",
+      "2位 ~ 5位",
       "1",
       "2",
       "3",
@@ -67183,9 +68322,6 @@
       "7",
       "8",
       "9",
-      "10",
-      "11",
-      "12",
       "順位割合",
       "20~50%",
       "走行距離",
@@ -73046,8 +74182,8 @@
     "conditions": [
       "発動条件",
       ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
-      "リグヒ条件",
-      "2位 ~ 8位",
+      "チャンミ条件",
+      "2位 ~ 6位",
       "1",
       "2",
       "3",
@@ -73057,9 +74193,6 @@
       "7",
       "8",
       "9",
-      "10",
-      "11",
-      "12",
       "レースの距離",
       "長距離",
       "走行距離",
@@ -73105,6 +74238,80 @@
       "related_skill_ids": []
     },
     "skill_name_ko": "Tidebreaker"
+  },
+  "910911": {
+    "skill_id": 910911,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/910911",
+    "name_jp": "<継承>ジュ・テーム☆バカンス！",
+    "name_kana": null,
+    "description": "レース後半の第3コーナーで中団だと速度がちょっと上がる2000mのレースでそこが上り坂ならわずかに上げ続ける",
+    "category": "固有",
+    "rarity": "R",
+    "pt": 200,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "4位 ~ 8位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "走行距離",
+      "50%以降",
+      "コーナー",
+      "第3コーナー",
+      "順位割合",
+      "40~90%",
+      "坂",
+      "上り坂",
+      "レースの距離",
+      "2000m",
+      "OR"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.15,
+        "raw_value": "0.15[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 3.6,
+        "raw_value": "3.6秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      },
+      {
+        "name": "OR",
+        "value": 0.05,
+        "raw_value": "0.05[m/s]"
+      }
+    ],
+    "duration": "3.6秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "15（スピード）"
+    ],
+    "acquisition": [],
+    "relations": {
+      "upper_lower_skill_ids": [
+        110911
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "주・템~므☆바캉스!"
   },
   "910981": {
     "skill_id": 910981,
@@ -77457,7 +78664,7 @@
     "popularity_bonus": [
       "60（スタミナ）",
       "取得条件1",
-      "＜追込＞のスキルを2個以上所持する」または「育成イベント「気まぐれオトメのゴルシちゃん☆」で制限されたトレーニングを1回以上行う」または「＜追込＞のスキルを2個以上所持する",
+      "育成イベント「気まぐれオトメのゴルシちゃん☆」で制限されたトレーニングを1回以上行う」または「＜追込＞のスキルを2個以上所持する」または「＜追込＞のスキルを2個以上所持する",
       "取得条件2"
     ],
     "acquisition": [],
@@ -78264,8 +79471,8 @@
     "conditions": [
       "発動条件",
       ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
-      "リグヒ条件",
-      "1位 ~ 6位",
+      "チャンミ条件",
+      "1位 ~ 5位",
       "1",
       "2",
       "3",
@@ -78275,9 +79482,6 @@
       "7",
       "8",
       "9",
-      "10",
-      "11",
-      "12",
       "作戦",
       "逃げ",
       "レースの距離",
@@ -79385,7 +80589,7 @@
     "popularity_bonus": [
       "60（パワー）",
       "取得条件1",
-      "育成イベント「アンタとワルツを」で ヒシアマゾンとダンスを上手に踊る」または「基礎能力[パワー]が800以上になる",
+      "基礎能力[パワー]が800以上になる」または「育成イベント「アンタとワルツを」で ヒシアマゾンとダンスを上手に踊る",
       "取得条件2"
     ],
     "acquisition": [],
@@ -81320,7 +82524,7 @@
     "popularity_bonus": [
       "60（パワー）",
       "取得条件1",
-      "中距離のGⅠを2勝以上する」または「基礎能力[スピード]が800以上になる",
+      "基礎能力[スピード]が800以上になる」または「中距離のGⅠを2勝以上する",
       "取得条件2"
     ],
     "acquisition": [],
@@ -81988,7 +83192,7 @@
     "popularity_bonus": [
       "60（スピード）",
       "取得条件1",
-      "「切れ者」を持つ状態で育成を完了する」または「基礎能力[パワー]が800以上になる",
+      "基礎能力[パワー]が800以上になる」または「「切れ者」を持つ状態で育成を完了する",
       "取得条件2"
     ],
     "acquisition": [],
@@ -82495,7 +83699,7 @@
     "popularity_bonus": [
       "60（スピード）",
       "取得条件1",
-      "マイルCSを勝利する」または「基礎能力[賢さ]が800以上になる",
+      "基礎能力[賢さ]が800以上になる」または「マイルCSを勝利する",
       "取得条件2"
     ],
     "acquisition": [],
@@ -83675,7 +84879,7 @@
     "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/102601111",
     "name_jp": "クロックアップ",
     "name_kana": null,
-    "description": "スタート時に加速力がすごく上がる＜作戦・逃げ＞",
+    "description": "スタート時に加速力がすごく上がる東京レース場の2400mのレースならものすごく上がる＜作戦・逃げ＞",
     "category": "序盤",
     "rarity": "SSR（進化）",
     "pt": null,
@@ -83684,13 +84888,18 @@
       "作戦",
       "逃げ",
       "条件なし",
-      "-"
+      "-",
+      "レース場",
+      "東京レース場",
+      "レースの距離",
+      "2400m",
+      "OR"
     ],
     "effects": [
       {
         "name": "加速度",
-        "value": 0.5,
-        "raw_value": "0.5[m/s²]"
+        "value": 0.6,
+        "raw_value": "0.6[m/s²]"
       },
       {
         "name": "継続時間",
@@ -83701,6 +84910,11 @@
         "name": "クールダウン",
         "value": 500.0,
         "raw_value": "500秒 × レース距離/1000"
+      },
+      {
+        "name": "OR",
+        "value": 0.5,
+        "raw_value": "0.5[m/s²]"
       }
     ],
     "duration": "1.2秒 × レース距離/1000",
@@ -83717,7 +84931,8 @@
       "upper_lower_skill_ids": [
         100261,
         200531,
-        102601211
+        102601211,
+        102601311
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -83730,15 +84945,20 @@
     "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/102601211",
     "name_jp": "困難を乗り越える者",
     "name_kana": null,
-    "description": "レース中盤のどこかで3番手以内だと持久力を回復し速度がわずかに上がる＜中距離＞",
-    "category": "中盤",
+    "description": "中盤突入時に持久力を回復するその後中盤のどこかで前方だと速度がわずかに上がる＜中距離＞",
+    "category": "序盤",
     "rarity": "SSR（進化）",
     "pt": null,
     "conditions": [
       "発動条件",
       ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "レースの距離",
+      "中距離",
+      "走行距離",
+      "16~18%",
+      "AFTER",
       "チャンミ条件",
-      "1位 ~ 3位",
+      "1位 ~ 5位",
       "1",
       "2",
       "3",
@@ -83748,12 +84968,12 @@
       "7",
       "8",
       "9",
-      "レースの距離",
-      "中距離",
+      "他効果を発動済",
+      "-",
       "対象フェーズのどこか",
       "中盤",
-      "順位",
-      "3位以内"
+      "順位割合",
+      "50%以上"
     ],
     "effects": [
       {
@@ -83762,22 +84982,17 @@
         "raw_value": "5.5% 回復"
       },
       {
-        "name": "目標速度",
-        "value": 0.15,
-        "raw_value": "0.15[m/s]"
-      },
-      {
-        "name": "継続時間",
-        "value": 3.0,
-        "raw_value": "3秒 × レース距離/1000"
-      },
-      {
         "name": "クールダウン",
         "value": 500.0,
         "raw_value": "500秒 × レース距離/1000"
+      },
+      {
+        "name": "目標速度",
+        "value": 0.15,
+        "raw_value": "0.15[m/s]"
       }
     ],
-    "duration": "3秒 × レース距離/1000",
+    "duration": "-",
     "cooldown": "500秒 × レース距離/1000",
     "wisdom_check": "あり",
     "popularity_bonus": [
@@ -83791,7 +85006,8 @@
       "upper_lower_skill_ids": [
         100261,
         200711,
-        102601111
+        102601111,
+        102601311
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -83929,7 +85145,7 @@
     "popularity_bonus": [
       "60（スピード）",
       "取得条件1",
-      "速度が上がるスキルを3個以上所持する」または「育成イベント「Apply」を発生させる",
+      "育成イベント「Apply」を発生させる」または「速度が上がるスキルを3個以上所持する",
       "取得条件2"
     ],
     "acquisition": [],
@@ -88783,7 +89999,7 @@
     "popularity_bonus": [
       "60（スピード）",
       "取得条件1",
-      "＜差し＞のスキルを2個以上所持する」または「作戦「差し」でGⅠを2勝以上する",
+      "作戦「差し」でGⅠを2勝以上する」または「＜差し＞のスキルを2個以上所持する",
       "取得条件2"
     ],
     "acquisition": [],
@@ -89727,7 +90943,7 @@
     "popularity_bonus": [
       "60（パワー）",
       "取得条件1",
-      "基礎能力[スピード]が800以上になる」または「オークスを勝利する",
+      "オークスを勝利する」または「基礎能力[スピード]が800以上になる",
       "取得条件2"
     ],
     "acquisition": [],
@@ -90162,6 +91378,7 @@
       "upper_lower_skill_ids": [
         120451,
         202371,
+        104503121,
         104503211
       ],
       "evolution_to_skill_ids": [],
@@ -90224,7 +91441,8 @@
       "upper_lower_skill_ids": [
         120451,
         202481,
-        104503111
+        104503111,
+        104503121
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
@@ -91125,7 +92343,7 @@
     "popularity_bonus": [
       "60（スタミナ）",
       "取得条件1",
-      "GⅠを2勝以上する」または「有馬記念を勝利する",
+      "有馬記念を勝利する」または「GⅠを2勝以上する",
       "取得条件2"
     ],
     "acquisition": [],
@@ -96927,7 +98145,7 @@
     "popularity_bonus": [
       "60（スピード）",
       "取得条件1",
-      "育成ウマ娘とのお出かけを1回以上行う」または「友人タイプまたはグループタイプとのお出かけを1回以上行う",
+      "友人タイプまたはグループタイプとのお出かけを1回以上行う」または「育成ウマ娘とのお出かけを1回以上行う",
       "取得条件2"
     ],
     "acquisition": [],
@@ -98232,7 +99450,7 @@
     "popularity_bonus": [
       "60（スタミナ）",
       "取得条件1",
-      "トレーニングに1度も失敗しない」または「基礎能力[賢さ]が800以上になる",
+      "基礎能力[賢さ]が800以上になる」または「トレーニングに1度も失敗しない",
       "取得条件2"
     ],
     "acquisition": [],
@@ -99233,7 +100451,7 @@
     "popularity_bonus": [
       "60（スピード）",
       "取得条件1",
-      "育成イベント「勃発！委員長バトル！」でサクラバクシンオーとのトレーニング勝負で、爽やかな汗を流す」または「速度が上がるスキルを3個以上所持する",
+      "速度が上がるスキルを3個以上所持する」または「育成イベント「勃発！委員長バトル！」でサクラバクシンオーとのトレーニング勝負で、爽やかな汗を流す",
       "取得条件2"
     ],
     "acquisition": [],
@@ -102269,6 +103487,141 @@
     },
     "skill_name_ko": "하이 소사이어티・멘탈리티!"
   },
+  "109102111": {
+    "skill_id": 109102111,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/109102111",
+    "name_jp": "デザートジュエルに魅せられ",
+    "name_kana": null,
+    "description": "レース最終盤始めのどこかでラストスパートの最中なら速度がすごく上がる＜中距離＞",
+    "category": "終盤",
+    "rarity": "SSR（進化）",
+    "pt": null,
+    "conditions": [
+      "発動条件",
+      "レースの距離",
+      "中距離",
+      "ラストスパート",
+      "-",
+      "対象フェーズ前半のどこか"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.45,
+        "raw_value": "0.45[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 3.0,
+        "raw_value": "3秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "3秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "60（スピード）",
+      "取得条件1",
+      "育成イベント「あの頃みたいに」を発生させる」または「速度が上がるスキルを3個以上所持する",
+      "取得条件2"
+    ],
+    "acquisition": [],
+    "relations": {
+      "upper_lower_skill_ids": [
+        110911,
+        203431,
+        109102211
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "데저트 쥬얼에 사로잡혀"
+  },
+  "109102211": {
+    "skill_id": 109102211,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/109102211",
+    "name_jp": "いざ征かん！マリンロード",
+    "name_kana": null,
+    "description": "レース中盤のどこかで中団以降だとしばらくの間速度が上がる、京都レース場で賢さが十二分に高いと効果が増える＜作戦・差し＞",
+    "category": "中盤",
+    "rarity": "SSR（進化）",
+    "pt": null,
+    "conditions": [
+      "発動条件",
+      ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
+      "チャンミ条件",
+      "4位 ~ 9位",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "作戦",
+      "差し",
+      "対象フェーズのどこか",
+      "中盤",
+      "順位割合",
+      "40%以下",
+      "レース場",
+      "京都レース場",
+      "賢さ",
+      "1200以上",
+      "OR"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.4,
+        "raw_value": "0.4[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 4.0,
+        "raw_value": "4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      },
+      {
+        "name": "OR",
+        "value": 0.35,
+        "raw_value": "0.35[m/s]"
+      }
+    ],
+    "duration": "4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "60（スピード）",
+      "取得条件1",
+      "秋華賞を勝利する」または「＜差し＞のスキルを2個以上所持する",
+      "取得条件2"
+    ],
+    "acquisition": [],
+    "relations": {
+      "upper_lower_skill_ids": [
+        110911,
+        202641,
+        109102111
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "자, 가자! 마린 로드"
+  },
   "109301111": {
     "skill_id": 109301111,
     "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/109301111",
@@ -102754,6 +104107,216 @@
       "related_skill_ids": []
     },
     "skill_name_ko": "천하의 갈림길"
+  },
+  "109701111": {
+    "skill_id": 109701111,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/109701111",
+    "name_jp": "赫き胎動",
+    "name_kana": null,
+    "description": "「衝動」が発動していると、最終コーナー前の第3コーナーのどこかでものすごく前に出る＜マイル/中距離＞",
+    "category": "特定条件",
+    "rarity": "SSR（進化）",
+    "pt": null,
+    "conditions": [
+      "発動条件",
+      "レースの距離",
+      "マイル",
+      "対象コーナーのどこか",
+      "第3コーナー",
+      "指定のスキルを発動済",
+      "衝動",
+      "OR",
+      "中距離"
+    ],
+    "effects": [
+      {
+        "name": "即時速度上昇",
+        "value": 0.55,
+        "raw_value": "0.55[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 3.0,
+        "raw_value": "3秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      }
+    ],
+    "duration": "3秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "60（パワー）",
+      "取得条件1",
+      "GⅠを6勝以上する",
+      "取得条件2"
+    ],
+    "acquisition": [],
+    "relations": {
+      "upper_lower_skill_ids": [
+        100971,
+        203791,
+        109701211,
+        109701221
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "붉은 태동"
+  },
+  "109701211": {
+    "skill_id": 109701211,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/109701211",
+    "name_jp": "誰にも告げぬ誓い",
+    "name_kana": null,
+    "description": "中盤の上り坂ですごく前に出る「衝動」が発動していると、その後終盤目前の下り坂で少し前に出て加速力がわずかに上がる＜中距離＞",
+    "category": "中盤",
+    "rarity": "SSR（進化）",
+    "pt": null,
+    "conditions": [
+      "発動条件",
+      "レースの距離",
+      "中距離",
+      "フェーズ",
+      "中盤",
+      "坂",
+      "上り坂",
+      "AFTER",
+      "他効果を発動済",
+      "-",
+      "下り坂",
+      "走行距離",
+      "60%以降",
+      "指定のスキルを発動済",
+      "衝動"
+    ],
+    "effects": [
+      {
+        "name": "即時速度上昇",
+        "value": 0.45,
+        "raw_value": "0.45[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 2.4,
+        "raw_value": "2.4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      },
+      {
+        "name": "AFTER",
+        "value": 0.25,
+        "raw_value": "0.25[m/s]"
+      },
+      {
+        "name": "加速度",
+        "value": 0.2,
+        "raw_value": "0.2[m/s²]"
+      }
+    ],
+    "duration": "2.4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "60（パワー）",
+      "取得条件1",
+      "＜中距離＞のスキルを4個以上所持する」または「速度が上がるスキルを5個以上所持する"
+    ],
+    "acquisition": [],
+    "relations": {
+      "upper_lower_skill_ids": [
+        100971,
+        203801,
+        109701111,
+        109701221
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "누구에게도 알리지 않은 맹세"
+  },
+  "109701221": {
+    "skill_id": 109701221,
+    "url": "https://xn--gck1f423k.xn--1bvt37a.tools/skills/109701221",
+    "name_jp": "呼び覚まされし願い",
+    "name_kana": null,
+    "description": "レース中盤のどこかで速度が少し上がる「衝動」が発動していると、その後終盤始めの早めのどこかで前に出て加速力がちょっと上がる＜マイル/中距離＞",
+    "category": "中盤",
+    "rarity": "SSR（進化）",
+    "pt": null,
+    "conditions": [
+      "発動条件",
+      "レースの距離",
+      "マイル",
+      "対象フェーズのどこか",
+      "中盤",
+      "OR",
+      "中距離",
+      "AFTER",
+      "他効果を発動済",
+      "-",
+      "対象フェーズ25%のどこか",
+      "終盤",
+      "指定のスキルを発動済",
+      "衝動"
+    ],
+    "effects": [
+      {
+        "name": "目標速度",
+        "value": 0.25,
+        "raw_value": "0.25[m/s]"
+      },
+      {
+        "name": "継続時間",
+        "value": 2.4,
+        "raw_value": "2.4秒 × レース距離/1000"
+      },
+      {
+        "name": "クールダウン",
+        "value": 500.0,
+        "raw_value": "500秒 × レース距離/1000"
+      },
+      {
+        "name": "即時速度上昇",
+        "value": 0.35,
+        "raw_value": "0.35[m/s]"
+      },
+      {
+        "name": "加速度",
+        "value": 0.1,
+        "raw_value": "0.1[m/s²]"
+      }
+    ],
+    "duration": "2.4秒 × レース距離/1000",
+    "cooldown": "500秒 × レース距離/1000",
+    "wisdom_check": "あり",
+    "popularity_bonus": [
+      "30（スピード）、30（パワー）",
+      "取得条件1",
+      "育成イベント「ハチャメチャ大競技大会！」を発生させる」または「基礎能力[根性]が600以上になる",
+      "取得条件2"
+    ],
+    "acquisition": [],
+    "relations": {
+      "upper_lower_skill_ids": [
+        100971,
+        203801,
+        109701111,
+        109701211
+      ],
+      "evolution_to_skill_ids": [],
+      "evolution_from_skill_ids": [],
+      "related_skill_ids": []
+    },
+    "skill_name_ko": "깨어난 염원"
   },
   "109801111": {
     "skill_id": 109801111,
@@ -105494,8 +107057,8 @@
     "conditions": [
       "発動条件",
       ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
-      "リグヒ条件",
-      "1位 ~ 6位",
+      "チャンミ条件",
+      "1位 ~ 5位",
       "1",
       "2",
       "3",
@@ -105505,9 +107068,6 @@
       "7",
       "8",
       "9",
-      "10",
-      "11",
-      "12",
       "レースの距離",
       "2200m",
       "対象フェーズのどこか",
@@ -105573,8 +107133,8 @@
     "conditions": [
       "発動条件",
       ".css-1l6e05h{-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;width:1em;height:1em;display:inline-block;-webkit-flex-shrink:0;-ms-flex-negative:0;flex-shrink:0;-webkit-transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;transition:fill 200ms cubic-bezier(0.4, 0, 0.2, 1) 0ms;fill:currentColor;font-size:inherit;}",
-      "リグヒ条件",
-      "1位 ~ 6位",
+      "チャンミ条件",
+      "1位 ~ 5位",
       "1",
       "2",
       "3",
@@ -105584,9 +107144,6 @@
       "7",
       "8",
       "9",
-      "10",
-      "11",
-      "12",
       "作戦",
       "先行",
       "レースの距離",
@@ -106203,6 +107760,7 @@
       "upper_lower_skill_ids": [
         101191,
         200014,
+        111901121,
         111901211
       ],
       "evolution_to_skill_ids": [],
@@ -106270,7 +107828,8 @@
       "upper_lower_skill_ids": [
         101191,
         203001,
-        111901111
+        111901111,
+        111901121
       ],
       "evolution_to_skill_ids": [],
       "evolution_from_skill_ids": [],
